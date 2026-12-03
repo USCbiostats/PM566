@@ -4,7 +4,7 @@ link-citations: true
 toc: false
 ---
 
-Due date: Sunday December 6th, 2026, by 11:59pm Pacific Time.
+Due date: **Sunday December 6th, 2026,** by 11:59pm Pacific Time.
 
 **Learning Objective**: To apply the skills learned in
 PM 566 by analyzing and interpreting a dataset of your choice. This should
@@ -60,5 +60,6 @@ presentation, with 5 minutes for questions. This presentation can be somewhat
 informal, but we want to see that you have a deep understanding of your dataset
 and results.
 
+Time: **Monday December 14th, 2026, 11am - 1pm** in SSB 114.
 
 

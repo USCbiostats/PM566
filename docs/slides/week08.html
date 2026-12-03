@@ -316,8 +316,8 @@ code.r,code.cpp{
 <div class="cell-output cell-output-stdout">
 <pre><code>Unit: microseconds
                    expr     min       lq      mean   median       uq     max
-    forLoopRoots(10000) 227.099 236.0165 250.98929 249.7515 260.7395 353.543
- VectorizedRoots(10000)  19.106  25.3380  33.01197  27.1625  28.7820 571.540
+    forLoopRoots(10000) 221.031 224.9465 239.89018 232.3675 252.7035 425.334
+ VectorizedRoots(10000)  21.648  25.2970  34.80039  25.9940  27.6340 735.048
  neval
    100
    100</code></pre>
@@ -393,9 +393,9 @@ code.r,code.cpp{
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a aria-label="1"></a><span class="fu">microbenchmark</span>(<span class="fu">method1</span>(vec), <span class="fu">method2</span>(vec))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>Unit: microseconds
-         expr      min       lq       mean    median        uq      max neval
- method1(vec) 2204.693 2334.868 2475.44101 2359.7755 2418.8155 4364.942   100
- method2(vec)   74.538   79.499   99.94529   83.2505   85.8335 1773.578   100</code></pre>
+         expr      min        lq     mean   median        uq      max neval
+ method1(vec) 2109.983 2309.8375 2524.115 2383.597 2537.0185 5077.604   100
+ method2(vec)   74.251   79.2735  100.345   82.287   88.8265 1629.709   100</code></pre>
 </div>
 </div>
 </section>
@@ -414,9 +414,9 @@ code.r,code.cpp{
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a aria-label="1"></a><span class="fu">microbenchmark</span>(<span class="fu">method2</span>(vec), <span class="fu">method3</span>(vec))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>Unit: microseconds
-         expr    min      lq     mean median     uq     max neval
- method2(vec) 75.399 80.7290 84.40957 82.861 86.346 138.949   100
- method3(vec)  1.312  1.5375  6.16435  1.681  1.886 443.825   100</code></pre>
+         expr    min     lq     mean median      uq     max neval
+ method2(vec) 76.014 78.884 83.89994 81.016 87.7605 123.492   100
+ method3(vec)  1.353  1.558  5.91589  1.722  1.8860 417.216   100</code></pre>
 </div>
 </div>
 </section>
